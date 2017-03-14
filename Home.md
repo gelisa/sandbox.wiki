@@ -6,6 +6,7 @@
 * Download spark from their website
 * pip install py4j
 * add the following to the .bashrc
+
     ````bash
     export SPARK_HOME=/usr/local/spark
     export PYTHONPATH=$SPARK_HOME/python
