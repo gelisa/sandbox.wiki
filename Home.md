@@ -1,3 +1,5 @@
+# Spark
+
 ## Resources
 * Nice Spark intro: http://mlwhiz.com/blog/2015/09/07/Spark_Basics_Explained/
 
