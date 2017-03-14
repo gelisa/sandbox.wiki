@@ -3,7 +3,7 @@
 
 ### To install and work with Python
 * Install scala (not sure if necessary -- I had scala before)
-* Download spark from their website (any hadoop will do)
+* Download spark from their website (any hadoop will do) [http://spark.apache.org/downloads.html](http://spark.apache.org/downloads.html)
 * pip install py4j
 * add the following to the .bashrc
 
