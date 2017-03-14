@@ -10,5 +10,5 @@
     ````bash
     export SPARK_HOME=/usr/local/spark
     export PYTHONPATH=$SPARK_HOME/python
-    ```
+    
 * pip install pyspark
